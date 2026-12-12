@@ -1,0 +1,316 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f5;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   RESUME
+========================= */
+
+.resume {
+    width: 950px;
+    max-width: 95%;
+    margin: 40px auto;
+
+    display: flex;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 32%;
+
+    background: #111827;
+    color: #ffffff;
+
+    padding: 40px 28px;
+}
+
+
+/* =========================
+   PROFILE
+========================= */
+
+.profile {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.profile-img {
+    width: 125px;
+    height: 125px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    border: 4px solid #38bdf8;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.profile h1 {
+    font-size: 27px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.profile p {
+    color: #38bdf8;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   SIDEBAR SECTION
+========================= */
+
+.section {
+    margin-bottom: 32px;
+}
+
+.section h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    color: #38bdf8;
+
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid #374151;
+}
+
+.section p {
+    font-size: 13px;
+    color: #d1d5db;
+
+    margin-bottom: 9px;
+
+    word-break: break-word;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.section ul {
+    list-style: none;
+}
+
+.section li {
+    font-size: 14px;
+
+    color: #e5e7eb;
+
+    margin-bottom: 9px;
+
+    padding-left: 15px;
+
+    position: relative;
+}
+
+.section li::before {
+    content: "•";
+
+    position: absolute;
+    left: 0;
+
+    color: #38bdf8;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.content {
+    width: 68%;
+    padding: 45px 42px;
+}
+
+.content section {
+    margin-bottom: 32px;
+}
+
+.content h2 {
+    font-size: 20px;
+
+    color: #111827;
+
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+
+    border-bottom: 2px solid #38bdf8;
+}
+
+.content p {
+    font-size: 14px;
+    color: #4b5563;
+}
+
+
+/* =========================
+   EDUCATION / EXPERIENCE
+========================= */
+
+.item {
+    margin-bottom: 20px;
+
+    padding-left: 18px;
+
+    border-left: 3px solid #38bdf8;
+}
+
+.item h3 {
+    font-size: 17px;
+    color: #111827;
+
+    margin-bottom: 3px;
+}
+
+.item p {
+    font-size: 13px;
+    color: #6b7280;
+
+    margin-bottom: 8px;
+}
+
+.item ul {
+    margin-left: 18px;
+}
+
+.item li {
+    font-size: 14px;
+    color: #4b5563;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project {
+    padding: 16px 18px;
+
+    margin-bottom: 14px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.project h3 {
+    font-size: 16px;
+    color: #111827;
+
+    margin-bottom: 4px;
+}
+
+.project p {
+    font-size: 13px;
+}
+
+
+/* =========================
+   LINKS
+========================= */
+
+.sidebar a {
+    color: #d1d5db;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 750px) {
+
+    .resume {
+        flex-direction: column;
+        margin: 20px auto;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+        padding: 30px 25px;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .resume {
+        max-width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .sidebar {
+        padding: 30px 20px;
+    }
+
+    .content {
+        padding: 25px 20px;
+    }
+
+    .profile h1 {
+        font-size: 24px;
+    }
+}
